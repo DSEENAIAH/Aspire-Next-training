@@ -1,6 +1,4 @@
-# Node.js Backend Training Plan — 12 Days
-
-**Priority order:** Node.js core → Express → MongoDB glimpse → Full-stack (frontend–backend) integration project
+# Node.js Backend Training Plan — 
 
 ---
 
@@ -42,22 +40,22 @@
 
 ## Day 5 — Express.js Basics
 
+- nodejs server code VS expressjs server code
 - Installing Express, setting up an app
 - Routing (`app.get/post/put/delete`), route parameters, query params
-- Middleware concept — what it is, `app.use()`, built-in middleware (`express.json()`)
-- Serving static files
-- Project folder structure best practices (routes/controllers/models)
-
+- Handling 'Read' request using browser
+- Limitations of browser in API testing (post, patch, delete request)
+- Walkthrough of POSTMAN platform
+  
 ---
 
-## Day 6 — Express Advanced: Building a Real REST API
+## Day 6 — Building a Real REST API
 
-- Full CRUD API design (in-memory) — Create, Read, Update, Delete
-- Custom middleware (logging, validation)
-- Centralized error-handling middleware
-- Input validation (`express-validator` or manual checks)
-- Environment variables with `dotenv`
-
+- Full CRUD API design using mock data — Create, Read, Update, Delete
+- Testing APIs using POSTMAN
+- Middleware concept — what it is, middleware chain
+- built-in middleware functions - `express.urlencoded()` & `app.use()`
+  
 ---
 
 ## Day 7 — MongoDB Glimpse: NoSQL Fundamentals
@@ -75,7 +73,6 @@
 - Installing Mongoose, connecting to Atlas from a Node app
 - Schemas & Models — defining structure, data types, validation rules
 - CRUD via Mongoose (`.find()`, `.create()`, `.findByIdAndUpdate()`, `.findByIdAndDelete()`)
-- Replacing the in-memory array from Day 6 with real MongoDB persistence
 
 ---
 
@@ -83,44 +80,37 @@
 
 - Password hashing with `bcrypt`
 - User registration & login APIs
-- JWT — what it is, generating & verifying tokens
+- JWT — what it is, generating & verifying tokens (jsonwebtoken package)
+  
+---
+
+## Day 10 — Authentication & Authorization (continued)
+
+- Custom middlewares - next()
 - Protecting routes with auth middleware
-- Basics of role-based access (admin vs user) — brief mention
+- MVC architecture (refactoring the code)
 
 ---
 
-## Day 10 — Project Kickoff: Frontend–Backend Integration (Core Focus Day 1)
+## Day 11 — Backend Concepts
 
-- Recap: what "full-stack integration" actually means (client calls API, API talks to DB)
-- CORS — what it is, why it errors, how to configure `cors` middleware
-- Connecting a simple frontend (plain HTML/JS or React, based on class background) to the Express API using `fetch`/`axios`
-- Structuring the final project: decide the domain (e.g., Task Manager / Mini E-commerce / Blog App)
-- Assign project scope: entities, routes, pages needed
-- API contract discussion — deciding request/response shape frontend and backend agree on
+- CORS: Cross-Origin-Resource-Sharing
+- Centralised error handling middleware
 
 ---
 
-## Day 11 — Project Build Day: Full CRUD Integration
+## Day 12 — Backend Concepts
 
-- Wiring up all CRUD operations end-to-end: forms on frontend → POST/PUT/DELETE → MongoDB → UI updates
-- Handling loading/error states on the frontend
-- Protecting frontend actions using the JWT from Day 9 (attaching token in headers, conditional UI for logged-in users)
-- Testing the whole flow with Postman + browser together
-- Common integration bugs: CORS, wrong content-type, mismatched field names, async race conditions
-
----
-
-## Day 12 — Deployment, Polish & Wrap-Up
-
-- Environment variables for production, `.env` best practices, not committing secrets
-- Deploying backend (Render/Railway) + database (Atlas) + frontend (Vercel/Netlify)
-- Basic error handling/logging polish, README documentation
-- Recap of the full journey: Node core → Express → MongoDB → Auth → Integration
-- Discussion: next steps (learning TypeScript, testing, Docker, microservices, GraphQL — as future directions)
-
+- CORS package (handling credentails, handling headers)
+- axios library (CRUD operations)
+- proxy server
+  
 ---
 
 ## Documentation
 
 - https://www.npmjs.com/
 - https://nodejs.org/docs/latest/api/
+- https://www.mockaroo.com/
+- https://expressjs.com/
+- https://www.postman.com/
